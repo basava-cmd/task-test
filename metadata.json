@@ -1,0 +1,6 @@
+{
+  "name": "Cadence — Smart Task Manager",
+  "description": "A modern, persistent task management and productivity workspace with calendar scheduling, analytics, and light/dark themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
