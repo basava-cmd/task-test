@@ -34,3 +34,22 @@ Cadence Task Manager is a web-based project designed to help users organize and 
 
 ## Project Repository
 GitHub repository for Cadence Task Manager.
+
+
+
+
+
+## Activity 6 - Git Commands
+
+This project is used to demonstrate Git and GitHub operations.
+
+### Features
+- Task management
+- Create and update tasks
+- Track task completion
+
+### Git Practice
+- Clone repository
+- Create feature branch
+- Commit and push changes
+- Merge feature branch into main
